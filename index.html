@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Słodkie Marzenia - Sklep z przytulankami</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Roboto&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+body { background-color: #fff; color: #333; }
+a { text-decoration: none; color: inherit; }
+header { background-color: #FFC0CB; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+header h1 { font-family: 'Poppins', sans-serif; font-size: 28px; color: #fff; }
+nav a { margin: 0 15px; font-weight: bold; color: #fff; }
+.banner { background-color: #ffe6f0; text-align: center; padding: 50px 20px; }
+.banner h2 { font-family: 'Poppins', sans-serif; font-size: 36px; margin-bottom: 20px; color: #FF69B4; }
+.banner p { font-size: 18px; color: #333; }
+.category { padding: 40px 20px; }
+.category h3 { font-family: 'Poppins', sans-serif; font-size: 28px; margin-bottom: 20px; color: #FF69B4; text-align: center; }
+.products { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
+.product { background-color: #fff0f5; padding: 15px; border-radius: 15px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.2s; }
+.product:hover { transform: translateY(-5px); }
+.product img { width: 100%; height: 150px; object-fit: contain; margin-bottom: 10px; }
+.product h4 { font-size: 18px; margin-bottom: 10px; }
+.product p { font-weight: bold; margin-bottom: 10px; color: #FF69B4; }
+.product button { background-color: #FF69B4; color: #fff; border: none; padding: 10px 15px; border-radius: 10px; cursor: pointer; font-weight: bold; }
+.product button:hover { background-color: #ff3399; }
+#cart { position: fixed; top: 80px; right: 20px; background: #fff0f5; padding: 15px; border-radius: 10px; width: 250px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+#cart h3 { font-family: 'Poppins', sans-serif; margin-bottom: 10px; color: #FF69B4; }
+.cart-item { display: flex; justify-content: space-between; margin-bottom: 8px; }
+footer { background-color: #FFC0CB; color: #fff; text-align: center; padding: 20px; margin-top: 50px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Słodkie Marzenia</h1>
+<nav>
+<a href="#">Strona główna</a>
+<a href="#">Sklep</a>
+<a href="#">Nowości</a>
+<a href="#">Promocje</a>
+<a href="#">Kontakt</a>
+</nav>
+</header>
+
+<div class="banner">
+<h2>Przytulanki, które spełniają słodkie marzenia!</h2>
+<p>Znajdź swojego idealnego pluszaka już dziś!</p>
+</div>
+
+<!-- Kategorie i produkty -->
+<div class="category">
+<h3>Małe przytulanki (do 20 cm)</h3>
+<div class="products">
+<!-- 10 produktów -->
+<div class="product" data-name="Mini miś różowy" data-price="39">
+<img src="https://cdn.pixabay.com/photo/2017/08/30/02/44/teddy-bear-2692300_960_720.jpg" alt="Mini miś różowy">
+<h4>Mini miś różowy</h4>
+<p>39 zł</p>
+<button class="add-to-cart">Dodaj do koszyka</button>
+</div>
+<div class="product" data-name="Mini króliczek biały" data-price="35">
+<img src="https://cdn.pixabay.com/photo/2016/04/01/10/11/teddy-bear-1305560_960_720.jpg" alt="Mini króliczek biały">
+<h4>Mini króliczek biały</h4>
+<p>35 zł</p>
+<button class="add-to-cart">Dodaj do koszyka</button>
+</div>
+<!-- Dodaj pozostałe 8 małych przytulanek w tym samym stylu -->
+</div>
+</div>
+
+<div class="category">
+<h3>Średnie przytulanki (20–50 cm)</h3>
+<div class="products">
+<!-- 20 produktów -->
+<div class="product" data-name="Miś klasyczny brązowy" data-price="79">
+<img src="https://cdn.pixabay.com/photo/2016/10/28/22/25/teddy-1777566_960_720.jpg" alt="Miś klasyczny brązowy">
+<h4>Miś klasyczny brązowy</h4>
+<p>79 zł</p>
+<button class="add-to-cart">Dodaj do koszyka</button>
+</div>
+<div class="product" data-name="Króliczek różowy" data-price="75">
+<img src="https://cdn.pixabay.com/photo/2016/10/28/22/25/teddy-1777569_960_720.jpg" alt="Króliczek różowy">
+<h4>Króliczek różowy</h4>
+<p>75 zł</p>
+<button class="add-to-cart">Dodaj do koszyka</button>
+</div>
+<!-- Dodaj pozostałe 18 średnich przytulanek -->
+</div>
+</div>
+
+<div class="category">
+<h3>Duże przytulanki (powyżej 50 cm)</h3>
+<div class="products">
+<!-- 20 produktów -->
+<div class="product" data-name="Duży miś brązowy" data-price="149">
+<img src="https://cdn.pixabay.com/photo/2017/08/30/02/44/teddy-bear-2692300_960_720.jpg" alt="Duży miś brązowy">
+<h4>Duży miś brązowy</h4>
+<p>149 zł</p>
+<button class="add-to-cart">Dodaj do koszyka</button>
+</div>
+<div class="product" data-name="Duży króliczek biały" data-price="139">
+<img src="https://cdn.pixabay.com/photo/2016/04/01/10/11/teddy-bear-1305560_960_720.jpg" alt="Duży króliczek biały">
+<h4>Duży króliczek biały</h4>
+<p>139 zł</p>
+<button class="add-to-cart">Dodaj do koszyka</button>
+</div>
+<!-- Dodaj pozostałe 18 dużych przytulanek -->
+</div>
+</div>
+
+<!-- Koszyk -->
+<div id="cart">
+<h3>Koszyk</h3>
+<div id="cart-items"></div>
+<p>Łącznie: <span id="cart-total">0</span> zł</p>
+</div>
+
+<footer>
+&copy; 2025 Słodkie Marzenia | Wszystkie prawa zastrzeżone
+</footer>
+
+<script>
+// Prosty koszyk
+const cart = [];
+const buttons = document.querySelectorAll('.add-to-cart');
+const cartItems = document.getElementById('cart-items');
+const cartTotal = document.getElementById('cart-total');
+
+buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+        const product = btn.parentElement;
+        const name = product.dataset.name;
+        const price = parseInt(product.dataset.price);
+        cart.push({name, price});
+        renderCart();
+    });
+});
+
+function renderCart() {
+    cartItems.innerHTML = '';
+    let total = 0;
+    cart.forEach(item => {
+        const div = document.createElement('div');
+        div.classList.add('cart-item');
+        div.textContent = `${item.name} - ${item.price} zł`;
+        cartItems.appendChild(div);
+        total += item.price;
+    });
+    cartTotal.textContent = total;
+}
+</script>
+
+</body>
+</html>
